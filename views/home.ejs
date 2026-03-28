@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+
+<h1>Featured Products</h1>
+
+<div class="grid">
+  <% products.forEach(p => { %>
+    <div class="card">
+      <h3><%= p.name %></h3>
+      <p>$<%= p.price %></p>
+      <a href="/products/<%= p._id %>">View</a>
+    </div>
+  <% }) %>
+</div>
+
+<%- include('partials/footer') %>

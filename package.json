@@ -19,9 +19,11 @@
   },
   "homepage": "https://github.com/Uzma2147/Ecommerce-Backend-Design#readme",
   "dependencies": {
+    "bcryptjs": "^3.0.3",
     "ejs": "^5.0.1",
     "express": "^5.2.1",
-    "mongoose": "^9.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.3.1",
     "nodemon": "^3.1.14"
   }
 }
